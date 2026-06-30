@@ -1,0 +1,40 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "harmony-marketplace",
+  "id": "harmony-marketplace",
+  "owner": {
+    "name": "Frank Mogensen",
+    "url": "https://github.com/fmogensen"
+  },
+  "metadata": {
+    "description": "Marketplace listing for harmony — declarative config for Claude Code.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "harmony",
+      "description": "Declarative config for Claude Code. One manifest, full lifecycle (install AND uninstall), per-Mac reconciliation. Manages plugins, marketplaces, hooks, MCP servers, brew deps, LaunchAgents, keybindings.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Frank Mogensen",
+        "url": "https://github.com/fmogensen"
+      },
+      "homepage": "https://github.com/fmogensen/harmony",
+      "license": "MIT",
+      "category": "workflow",
+      "keywords": [
+        "config",
+        "declarative",
+        "sync",
+        "settings",
+        "plugins",
+        "dotfiles",
+        "macos"
+      ],
+      "source": {
+        "source": "github",
+        "repo": "fmogensen/harmony"
+      }
+    }
+  ]
+}
