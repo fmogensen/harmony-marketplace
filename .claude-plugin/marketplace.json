@@ -35,6 +35,31 @@
         "source": "github",
         "repo": "fmogensen/harmony"
       }
+    },
+    {
+      "name": "personagraph",
+      "description": "Enrich a person or company into a sourced, confidence-scored dossier — self-hosted, EU-clean (maigret + socialscan + Danish CVR). Ships the /personagraph skill.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Frank Mogensen",
+        "url": "https://github.com/fmogensen"
+      },
+      "homepage": "https://github.com/fmogensen/personagraph",
+      "license": "MIT",
+      "category": "workflow",
+      "keywords": [
+        "osint",
+        "enrichment",
+        "contacts",
+        "people",
+        "company",
+        "cvr",
+        "gbrain"
+      ],
+      "source": {
+        "source": "github",
+        "repo": "fmogensen/personagraph"
+      }
     }
   ]
 }
